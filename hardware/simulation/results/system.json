@@ -1,0 +1,110 @@
+{
+  "clamp_slip_FS": {
+    "fresh, 400 N per bolt": {
+      "torque_capacity_Nm": 14.256,
+      "vertical_FS": 76.03600937717773,
+      "gust 100 km/h": 2.4547903767457084,
+      "gust 150 km/h": 1.0910179452203148,
+      "gust 200 km/h": 0.6136975941864271,
+      "turns_at_kmh": 156.6777066702761
+    },
+    "half lost to creep, 200 N per bolt": {
+      "torque_capacity_Nm": 7.128,
+      "vertical_FS": 38.01800468858887,
+      "gust 100 km/h": 1.2273951883728542,
+      "gust 150 km/h": 0.5455089726101574,
+      "gust 200 km/h": 0.30684879709321355,
+      "turns_at_kmh": 110.787868847309
+    }
+  },
+  "insert_pull": {
+    "allowable_N": 250,
+    "note": "M4 brass insert, 4-6 mm long, ASA; low end of published pull-out divided by 2",
+    "gust 100 km/h": {
+      "gauge M4 pull N": 19.770962470603095,
+      "shield M4 pull N": 17.149318537847225
+    },
+    "gust 150 km/h": {
+      "gauge M4 pull N": 44.48466555885695,
+      "shield M4 pull N": 37.07881707139584
+    },
+    "gust 200 km/h": {
+      "gauge M4 pull N": 79.08384988241238,
+      "shield M4 pull N": 64.98011501836389
+    }
+  },
+  "mast, wall 2.0 mm, gust 200 km/h": {
+    "von_mises_MPa": 73.22080251989183,
+    "FS on 210 MPa": 2.8680373988382533,
+    "sway_mm": 1.22111001590781,
+    "twist_deg": 0.24722880165801298
+  },
+  "mast, wall 1.0 mm, gust 200 km/h": {
+    "von_mises_MPa": 132.18717605624772,
+    "FS on 210 MPa": 1.588656375491687,
+    "sway_mm": 2.2044976168214165,
+    "twist_deg": 0.44632776487344056
+  },
+  "vibration": {
+    "arm only": {
+      "Hz": [
+        32.65934494855378,
+        33.173727793132215,
+        48.24768651793124
+      ],
+      "wind_that_can_excite_it_kmh": [
+        96.41038628813075,
+        97.9288444453263,
+        142.427170600933
+      ],
+      "resonant_force_N": 46.4947304579639,
+      "amplitude_mm": 0.35186657639397667,
+      "accel_g": 1.510371160064523
+    },
+    "arm + mast 2 mm": {
+      "Hz": [
+        26.89995078731346,
+        27.959716844851595,
+        32.630912723011434
+      ],
+      "wind_that_can_excite_it_kmh": [
+        79.40865472414934,
+        82.5370841260019,
+        96.32645435832977
+      ],
+      "resonant_force_N": 31.5421843506839,
+      "amplitude_mm": 0.8553711426175811,
+      "accel_g": 2.490854128709466
+    },
+    "arm + mast 1 mm": {
+      "Hz": [
+        22.666186086130338,
+        22.98382357572274,
+        31.77095196357431
+      ],
+      "wind_that_can_excite_it_kmh": [
+        66.91058132625676,
+        67.84824719553353,
+        93.78785019647135
+      ],
+      "resonant_force_N": 22.394722978338653,
+      "amplitude_mm": 0.959899135942906,
+      "accel_g": 1.9846011101785594
+    }
+  },
+  "rods_heat": {
+    "+20 K": {
+      "free_growth_mm": 0.216996,
+      "rod_force_N": 135.69261832286548,
+      "column_stress_MPa": 1.9535188554650325,
+      "nut_bearing_MPa": 7.9562149471483945
+    },
+    "+35 K": {
+      "free_growth_mm": 0.37974299999999994,
+      "rod_force_N": 237.46208206501456,
+      "column_stress_MPa": 3.418657997063806,
+      "nut_bearing_MPa": 13.923376157509688
+    },
+    "-10 K (night), slack mm": 0.108498
+  }
+}

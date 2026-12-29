@@ -8,6 +8,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ### Added
 
+- `hardware/simulation/`: Python load checks for the outdoor mechanical parts (mast clamp, arm, rain gauge base and radiation shield): wind loads measured on the CAD geometry, finite element stress and deflection, clamp slip, screw pull-out, vibration, thermal growth and mast stress. Includes the 2026-12-29 results and their assumptions. The STEP inputs are exported from Fusion and are not tracked.
 - First published STL release for the outdoor electronics box, `hardware/cad/exports/outdoor-box/2026-11-09-box-print-set/`: the Pico 2 socket v4 (body, bottom cover, retention frame, hinge and latch post blocks, bus ladder tray v2), holders for buck A, buck B, the Grove temperature sensor and the RS-485 breakouts, and the PWR-DIST spacer. Includes a part list with quantities, fasteners, print settings and checksums. Editable Fusion source is not yet included.
 - `.gitattributes` marking STL, STEP, F3D and 3MF files as binary.
 

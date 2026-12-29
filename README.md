@@ -214,9 +214,10 @@ weather-station/
 │   ├── pico/                   # Canonical Pico application and dependency lock
 │   └── zero/                   # Reserved for future expansion
 ├── hardware/
-│   └── cad/
-│       ├── source/             # Editable CAD (not yet published)
-│       └── exports/            # Versioned STL releases (outdoor-box print set)
+│   ├── cad/
+│   │   ├── source/             # Editable CAD (not yet published)
+│   │   └── exports/            # Versioned STL releases (outdoor-box print set)
+│   └── simulation/             # Load checks for the outdoor parts (Python)
 ├── infrastructure/
 ├── tests/
 ├── tools/
@@ -234,6 +235,7 @@ weather-station/
 | `backend/database/` | Test and prototype database models and SQL |
 | `docs/` | Engineering specifications, installation procedures, phase evidence, and deferred decisions |
 | `hardware/cad/` | Printable STL releases with part lists and print settings; editable CAD source to follow |
+| `hardware/simulation/` | Python load checks for the outdoor parts: wind, stress, clamp slip, vibration and heat |
 | `firmware/zero/`, `infrastructure/` | Expansion and deployment scaffolding; not evidence of completed runtime services |
 
 ### Pico 2 provisioning

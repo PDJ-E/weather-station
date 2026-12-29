@@ -1,0 +1,6 @@
+numpy
+scipy
+gmsh
+scikit-fem
+pypardiso
+pillow
